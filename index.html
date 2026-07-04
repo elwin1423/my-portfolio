@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elwin Mathew — Web Developer crafting clean, responsive websites and thoughtful user experiences. View my projects and get in touch.">
+  <meta name="author" content="Elwin Mathew">
+  <meta name="theme-color" content="#1a535c">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Elwin Mathew — Web Developer">
+  <meta property="og:description" content="Web Developer crafting clean, responsive websites and thoughtful user experiences.">
+  <meta property="og:url" content="https://elwinmathew.dev">
+  <meta property="og:image" content="https://elwinmathew.dev/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Elwin Mathew — Web Developer">
+  <meta name="twitter:description" content="Web Developer crafting clean, responsive websites and thoughtful user experiences.">
+
+  <title>Elwin Mathew — Web Developer</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="nav__logo" aria-label="Elwin Mathew — Home">
+        <span class="nav__logo-mark">EM</span>
+        <span class="nav__logo-text">Elwin Mathew</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow reveal">Web Developer</p>
+
+        <h1 class="hero__title reveal" id="hero-heading">
+          Elwin Mathew
+        </h1>
+
+        <p class="hero__tagline reveal">
+          Turning ideas into clean, responsive web experiences
+        </p>
+
+        <p class="hero__intro reveal">
+          I'm a developer who cares about the details — from semantic HTML and polished
+          CSS to smooth interactions in vanilla JavaScript. I build websites that look
+          great on every screen and feel effortless to use.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="mailto:elwinmathew100@gmail.com" class="btn btn--ghost">Email Me</a>
+        </div>
+
+        <div class="hero__scroll reveal" aria-hidden="true">
+          <span>Scroll</span>
+          <i class="fa-solid fa-arrow-down"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">About</span>
+          <h2 class="section__title" id="about-heading">Hello, I'm Elwin</h2>
+        </header>
+
+        <div class="about__grid">
+          <figure class="about__photo reveal">
+            <div class="about__avatar" role="img" aria-label="Portrait of Elwin Mathew">
+              <span class="about__avatar-initials">EM</span>
+            </div>
+            <figcaption class="about__caption">Elwin Mathew</figcaption>
+          </figure>
+
+          <div class="about__content">
+            <p class="about__bio reveal">
+              I'm a web developer with a strong eye for design and a love for writing
+              clean, maintainable code. I enjoy building things from scratch — no
+              frameworks required — and I'm always pushing myself to create interfaces
+              that are both beautiful and accessible.
+            </p>
+            <p class="about__bio reveal">
+              Whether it's a personal portfolio, a landing page, or an interactive web
+              app, I approach every project with the same goal: make it fast, make it
+              responsive, and make it something people actually want to use.
+            </p>
+
+            <ul class="about__facts reveal">
+              <li>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <span><strong>Based in:</strong> United Arab Emirates</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+                <span><strong>Focus:</strong> Front-end development, UI design, responsive layouts</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <span><strong>Reach me:</strong> <a href="mailto:elwinmathew100@gmail.com">elwinmathew100@gmail.com</a></span>
+              </li>
+              <li>
+                <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+                <span><strong>Currently:</strong> Building projects and growing my developer portfolio</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section skills" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Skills</span>
+          <h2 class="section__title" id="skills-heading">What I work with</h2>
+          <p class="section__subtitle">The tools and technologies behind my projects</p>
+        </header>
+
+        <div class="skills__grid">
+          <div class="skills__group reveal">
+            <h3 class="skills__category">
+              <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+              Languages
+            </h3>
+            <ul class="skills__list">
+              <li class="skill-badge">HTML5</li>
+              <li class="skill-badge">CSS3</li>
+              <li class="skill-badge">JavaScript</li>
+              <li class="skill-badge">Python</li>
+              <li class="skill-badge">SQL</li>
+            </ul>
+          </div>
+
+          <div class="skills__group reveal">
+            <h3 class="skills__category">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              Frameworks &amp; Libraries
+            </h3>
+            <ul class="skills__list">
+              <li class="skill-badge">React</li>
+              <li class="skill-badge">Node.js</li>
+              <li class="skill-badge">Express</li>
+              <li class="skill-badge">Tailwind CSS</li>
+              <li class="skill-badge">Bootstrap</li>
+            </ul>
+          </div>
+
+          <div class="skills__group reveal">
+            <h3 class="skills__category">
+              <i class="fa-solid fa-wrench" aria-hidden="true"></i>
+              Tools
+            </h3>
+            <ul class="skills__list">
+              <li class="skill-badge">Git &amp; GitHub</li>
+              <li class="skill-badge">VS Code</li>
+              <li class="skill-badge">Figma</li>
+              <li class="skill-badge">Chrome DevTools</li>
+              <li class="skill-badge">Responsive Design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section projects" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Projects</span>
+          <h2 class="section__title" id="projects-heading">Things I've built</h2>
+          <p class="section__subtitle">A selection of my recent work</p>
+        </header>
+
+        <div class="projects__grid">
+
+          <article class="project-card reveal">
+            <div class="project-card__accent project-card__accent--1" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Personal Portfolio</h3>
+              <p class="project-card__desc">
+                This site — a fully responsive portfolio built with semantic HTML, custom
+                CSS, and vanilla JavaScript. Features scroll animations, a mobile nav,
+                and a clean, professional design with no frameworks.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__accent project-card__accent--2" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">NovaMind Landing Page</h3>
+              <p class="project-card__desc">
+                A product landing page for an AI research summarization tool, with a
+                hero section, feature cards, pricing tier, and a responsive layout
+                designed for clarity and conversion.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>Tailwind CSS</li>
+                <li>Responsive UI</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
+                </a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__accent project-card__accent--3" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Task Manager App</h3>
+              <p class="project-card__desc">
+                A browser-based to-do application with add, complete, and delete
+                functionality. Built to practice DOM manipulation, local storage, and
+                clean UI patterns in vanilla JavaScript.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>Local Storage</li>
+                <li>CSS Grid</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
+                </a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-card__accent project-card__accent--4" aria-hidden="true"></div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Weather Dashboard</h3>
+              <p class="project-card__desc">
+                A weather lookup app that fetches live data from a public API and
+                displays current conditions, temperature, and a five-day forecast in a
+                card-based layout.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li>JavaScript</li>
+                <li>REST API</li>
+                <li>Fetch API</li>
+              </ul>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> Source Code
+                </a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Experience</span>
+          <h2 class="section__title" id="experience-heading">My journey so far</h2>
+        </header>
+
+        <ol class="timeline">
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2024-01">2024 — Present</time>
+              <h3 class="timeline__role">Independent Web Developer</h3>
+              <p class="timeline__company">Personal Projects &amp; Portfolio</p>
+              <p class="timeline__desc">
+                Designing and building responsive websites and web applications from the
+                ground up. Focused on front-end craft — semantic markup, accessible UI,
+                and performant vanilla JavaScript.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2023-01">2023 — 2024</time>
+              <h3 class="timeline__role">Web Development — Self-Directed Learning</h3>
+              <p class="timeline__company">Online Courses &amp; Practice Projects</p>
+              <p class="timeline__desc">
+                Studied HTML, CSS, JavaScript, and modern web practices through hands-on
+                projects. Built landing pages, interactive components, and API-driven
+                apps to solidify core skills.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <time class="timeline__date" datetime="2022-01">2022 — 2023</time>
+              <h3 class="timeline__role">Programming Foundations</h3>
+              <p class="timeline__company">Computer Science Basics</p>
+              <p class="timeline__desc">
+                Learned programming fundamentals including logic, data structures, and
+                problem-solving — laying the groundwork for a career in software and
+                web development.
+              </p>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__label">Contact</span>
+          <h2 class="section__title" id="contact-heading">Let's work together</h2>
+          <p class="section__subtitle">Have a project in mind? I'd love to hear from you.</p>
+        </header>
+
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <a href="mailto:elwinmathew100@gmail.com" class="contact__email">
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+              elwinmathew100@gmail.com
+            </a>
+
+            <ul class="contact__social" aria-label="Social media links">
+              <li>
+                <a href="mailto:elwinmathew100@gmail.com" aria-label="Email Elwin Mathew">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/elwinmathew" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/elwinmathew" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+
+            <p class="contact__note">
+              The best way to reach me is by email at
+              <a href="mailto:elwinmathew100@gmail.com">elwinmathew100@gmail.com</a>.
+              I'm open to freelance work, collaborations, and new opportunities.
+            </p>
+          </div>
+
+          <form class="contact__form reveal" action="mailto:elwinmathew100@gmail.com" method="POST" enctype="text/plain" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Hi Elwin, I'd like to talk about…"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Elwin Mathew. Built with HTML, CSS &amp; JavaScript.</p>
+
+      <ul class="footer__social" aria-label="Social media links">
+        <li>
+          <a href="mailto:elwinmathew100@gmail.com" aria-label="Email Elwin Mathew">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/elwinmathew" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com/in/elwinmathew" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
