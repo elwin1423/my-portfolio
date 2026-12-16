@@ -9,12 +9,12 @@
   /* -----------------------------------------------------------------------
      DOM References
      ----------------------------------------------------------------------- */
-  const header      = document.querySelector('.site-header');
-  const navToggle   = document.querySelector('.nav__toggle');
-  const navMenu     = document.querySelector('.nav__menu');
-  const navLinks    = document.querySelectorAll('.nav__link');
-  const sections    = document.querySelectorAll('section[id]');
-  const revealEls   = document.querySelectorAll('.reveal');
+  const header = document.querySelector('.site-header');
+  const navToggle = document.querySelector('.nav__toggle');
+  const navMenu = document.querySelector('.nav__menu');
+  const navLinks = document.querySelectorAll('.nav__link');
+  const sections = document.querySelectorAll('section[id]');
+  const revealEls = document.querySelectorAll('.reveal');
   const contactForm = document.querySelector('.contact__form');
 
   /* -----------------------------------------------------------------------
@@ -157,8 +157,8 @@
      ----------------------------------------------------------------------- */
   if (contactForm) {
     contactForm.addEventListener('submit', function (e) {
-      const name    = contactForm.querySelector('#name');
-      const email   = contactForm.querySelector('#email');
+      const name = contactForm.querySelector('#name');
+      const email = contactForm.querySelector('#email');
       const message = contactForm.querySelector('#message');
       let valid = true;
 
@@ -185,6 +185,17 @@
       contactForm.reset();
       */
     });
+  }
+  const technologies = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js"
+  ];
+
+  for (let i = 0; i < technologies.length; i++) {
+    console.log(technologies[i]);
   }
 
 })();
