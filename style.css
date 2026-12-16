@@ -1089,3 +1089,13 @@ button {
     transform: none;
   }
 }
+#learning ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+}
+#learning .skill-badge:hover {
+    transform: translateY(-3px);
+}
